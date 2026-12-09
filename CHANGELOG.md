@@ -1,6 +1,12 @@
 # Changelog
 
 
+## [6.1.6-4](https://github.com/eea/marine-backend/releases/tag/6.1.6-4) - 2026-12-09T14:15:21Z
+
+### Internal
+
+- chore: add release_docker.yml - [Laszlo Cseh -  [`abd5179`](https://github.com/eea/marine-backend/commit/abd5179f402a0a2c21596c21ab94cae6df1e0bfb)]
+
 ## [6.1.6-3](https://github.com/eea/marine-backend/releases/tag/6.1.6-3) - 2026-11-12T00:52:41Z
 
 ### Plone
